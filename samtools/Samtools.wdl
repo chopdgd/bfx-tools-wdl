@@ -32,7 +32,7 @@ task Samtools {
     ~{default="samtools" samtools} ~{command} \
       ~{"--reference " + reference} \
       ~{userString} \
-      ~{"--output " + output_filename} \
+      ~{"-o " + output_filename} \
       ~{input_file};
   }
 
