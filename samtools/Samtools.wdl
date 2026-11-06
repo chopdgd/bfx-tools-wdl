@@ -12,6 +12,7 @@ task Samtools {
     File ? reference
 
     File input_file
+    File ? input_idx_file
     String output_filename
     String command
     String ? userString
